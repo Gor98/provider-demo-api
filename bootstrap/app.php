@@ -1,6 +1,5 @@
 <?php
 
-use App\Http\Middleware\OptionalAuthenticate;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -19,14 +18,14 @@ return Application::configure(basePath: dirname(__DIR__))
                 ->group(base_path('routes/auth.php'));
 
             Route::middleware('api')
-                ->prefix('api/posts')
-                ->name('posts.')
-                ->group(base_path('routes/post.php'));
+                ->prefix('api/providers')
+                ->name('providers.')
+                ->group(base_path('routes/provider.php'));
 
             Route::middleware('api')
-                ->prefix('api/comments')
-                ->name('comments.')
-                ->group(base_path('routes/comment.php'));
+                ->prefix('api/categories')
+                ->name('categories.')
+                ->group(base_path('routes/category.php'));
         },
     )
     ->withMiddleware(function (Middleware $middleware) {

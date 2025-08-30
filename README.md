@@ -1,5 +1,5 @@
 
-# Post Task
+# Provider Task
 
 ## Project Setup
 
@@ -7,8 +7,8 @@ Follow these steps to set up and run the project:
 
 ### 1. Clone the Repository
 ```sh
-git clone git@github.com:Gor98/post-demo.git
-cd post-demo/
+git clone git@github.com:Gor98/provider-demo-api.git
+cd provider-demo-api/
 ```
 
 ### 2. Configure Environment Variables
@@ -52,7 +52,7 @@ php artisan test
 A Postman collection is included in the repository for testing the API endpoints.
 Import the collection into Postman to test the available routes easily.
 
-#### **Post-Commenting-Collection.postman_collection.json**
+#### **Provider-Collection.postman_collection.json**
 
 ## Additional Notes
 - Ensure Docker and Docker Compose are installed on your system.

@@ -2,8 +2,6 @@
 
 namespace App\Modules\Auth\Models;
 
-use App\Modules\Comment\Models\Comment;
-use App\Modules\Post\Models\Post;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Foundation\Auth\User as Authenticatable;
@@ -51,23 +49,6 @@ class User extends Authenticatable
         $this->attributes['password'] = Hash::needsRehash($password)
             ? Hash::make($password)
             : $password;
-    }
-
-
-    /**
-     * @return HasMany
-     */
-    public function posts():HasMany
-    {
-        return $this->hasMany(Post::class);
-    }
-
-    /**
-     * @return HasMany
-     */
-    public function comments() :HasMany
-    {
-        return $this->hasMany(Comment::class);
     }
 }
 
